@@ -1,0 +1,31 @@
+﻿<Window x:Class="Prakt13.Options"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        Title="Настройка размера таблицы"
+        Height="210" Width="310"
+        WindowStartupLocation="CenterOwner"
+        ResizeMode="NoResize"
+        Activated="Window_Activated">
+
+    <Grid Margin="15">
+        <Grid.RowDefinitions>
+            <RowDefinition Height="Auto"/>
+            <RowDefinition Height="Auto"/>
+            <RowDefinition Height="*"/>
+        </Grid.RowDefinitions>
+        <Grid.ColumnDefinitions>
+            <ColumnDefinition Width="Auto"/>
+            <ColumnDefinition Width="*"/>
+        </Grid.ColumnDefinitions>
+
+        <Label Content="Количество строк (M):" Grid.Row="0" Grid.Column="0" VerticalAlignment="Center"/>
+        <TextBox x:Name="txtRows" Grid.Row="0" Grid.Column="1" Height="26" Margin="5" VerticalContentAlignment="Center" ToolTip="Введите число строк (больше 0)"/>
+        <Label Content="Количество столбцов (N):" Grid.Row="1" Grid.Column="0" VerticalAlignment="Center"/>
+        <TextBox x:Name="txtCols" Grid.Row="1" Grid.Column="1" Height="26" Margin="5" VerticalContentAlignment="Center" ToolTip="Введите число столбцов (больше 0)"/>
+       
+        <StackPanel Grid.Row="2" Grid.Column="0" Grid.ColumnSpan="2" Orientation="Horizontal" HorizontalAlignment="Center" VerticalAlignment="Bottom">
+            <Button Content="Задать" Width="100" Margin="5" IsDefault="True" Click="BtnSet_Click"/>
+            <Button Content="Отмена" Width="100" Margin="5" IsCancel="True" Click="BtnCancel_Click"/>
+        </StackPanel>
+    </Grid>
+</Window>

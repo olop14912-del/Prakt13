@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="LibMas/LibMas.csproj" />
+  <Project Path="Prakt13/Prakt13.csproj" />
+</Solution>
